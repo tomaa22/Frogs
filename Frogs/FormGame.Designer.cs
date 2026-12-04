@@ -39,6 +39,7 @@
             Column8 = new DataGridViewImageColumn();
             Column9 = new DataGridViewImageColumn();
             label1 = new Label();
+            label2 = new Label();
             ((System.ComponentModel.ISupportInitialize)dataGridViewFrogs).BeginInit();
             SuspendLayout();
             // 
@@ -110,11 +111,21 @@
             label1.Text = "количество шагов";
             label1.Click += label1_Click;
             // 
+            // label2
+            // 
+            label2.AutoSize = true;
+            label2.Location = new Point(393, 225);
+            label2.Name = "label2";
+            label2.Size = new Size(38, 15);
+            label2.TabIndex = 2;
+            label2.Text = "label2";
+            // 
             // FormGame
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(1006, 450);
+            Controls.Add(label2);
             Controls.Add(label1);
             Controls.Add(dataGridViewFrogs);
             Name = "FormGame";
@@ -137,5 +148,6 @@
         private DataGridViewImageColumn Column8;
         private DataGridViewImageColumn Column9;
         private Label label1;
+        private Label label2;
     }
 }
