@@ -38,7 +38,7 @@
             Column7 = new DataGridViewImageColumn();
             Column8 = new DataGridViewImageColumn();
             Column9 = new DataGridViewImageColumn();
-            button1 = new Button();
+            label1 = new Label();
             ((System.ComponentModel.ISupportInitialize)dataGridViewFrogs).BeginInit();
             SuspendLayout();
             // 
@@ -100,27 +100,28 @@
             Column9.HeaderText = "Column9";
             Column9.Name = "Column9";
             // 
-            // button1
+            // label1
             // 
-            button1.Location = new Point(94, 253);
-            button1.Name = "button1";
-            button1.Size = new Size(75, 23);
-            button1.TabIndex = 1;
-            button1.Text = "button1";
-            button1.UseVisualStyleBackColor = true;
-            button1.Click += button1_Click;
+            label1.AutoSize = true;
+            label1.Location = new Point(142, 229);
+            label1.Name = "label1";
+            label1.Size = new Size(109, 15);
+            label1.TabIndex = 1;
+            label1.Text = "количество шагов";
+            label1.Click += label1_Click;
             // 
             // FormGame
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(1006, 450);
-            Controls.Add(button1);
+            Controls.Add(label1);
             Controls.Add(dataGridViewFrogs);
             Name = "FormGame";
             Text = "Лягушки-попрыгушки";
             ((System.ComponentModel.ISupportInitialize)dataGridViewFrogs).EndInit();
             ResumeLayout(false);
+            PerformLayout();
         }
 
         #endregion
@@ -135,6 +136,6 @@
         private DataGridViewImageColumn Column7;
         private DataGridViewImageColumn Column8;
         private DataGridViewImageColumn Column9;
-        private Button button1;
+        private Label label1;
     }
 }
